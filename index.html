@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Milano Cortina 2026 Winter Olympics overview, host cities, sports, and event countdown.">
+<title>Milano Cortina 2026 | Winter Olympics</title>
+<link rel="stylesheet" href="26.css">
+</head>
+<body>
+<header class="topbar">
+    <div class="container topbar-inner">
+        <a class="logo" href="#home"><span>Milano Cortina</span> 2026</a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="#about">About</a>
+            <a href="#sports">Sports</a>
+            <a href="#cities">Cities</a>
+            <a href="#countdown">Countdown</a>
+            <a href="#medals">Medals</a>
+        </nav>
+    </div>
+</header>
+
+<main id="home">
+    <section class="hero">
+        <div class="container hero-content">
+            <p class="kicker">XXV Olympic Winter Games</p>
+            <h1>Milano Cortina 2026</h1>
+            <p class="hero-lead">
+                The Winter Olympic Games return to Italy with a program that blends elite competition,
+                mountain heritage, and world-class event delivery.
+            </p>
+            <div class="hero-actions">
+                <button type="button" class="btn-primary" onclick="scrollToSection('about')">Explore the Games</button>
+                <a class="btn-link" href="#countdown">View Countdown</a>
+            </div>
+            <div class="hero-stats" role="list" aria-label="Event highlights">
+                <div class="stat" role="listitem">
+                    <span class="stat-value">90+</span>
+                    <span class="stat-label">Nations</span>
+                </div>
+                <div class="stat" role="listitem">
+                    <span class="stat-value">2,900+</span>
+                    <span class="stat-label">Athletes</span>
+                </div>
+                <div class="stat" role="listitem">
+                    <span class="stat-value">16</span>
+                    <span class="stat-label">Sports</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container split">
+            <div class="section-copy">
+                <p class="section-tag">Overview</p>
+                <h2>About the Games</h2>
+                <p>
+                    The Milano Cortina 2026 Winter Olympic Games will unite the world in celebration of winter sport,
+                    innovation, and Italian culture. Events will take place across northern Italy, combining modern
+                    cities with the breathtaking Dolomites mountain region.
+                </p>
+                <p>
+                    Thousands of athletes will compete in ice and snow disciplines, bringing precision, speed, and
+                    teamwork to a truly global stage.
+                </p>
+            </div>
+            <aside class="panel" aria-label="Key facts">
+                <h3>At a Glance</h3>
+                <ul>
+                    <li>Competition venues distributed across Lombardia, Veneto, and Trentino-Alto Adige.</li>
+                    <li>Infrastructure designed for long-term regional value and sustainable operations.</li>
+                    <li>A balanced schedule featuring iconic alpine and indoor ice disciplines.</li>
+                </ul>
+            </aside>
+        </div>
+    </section>
+
+    <section id="sports" class="section dark">
+        <div class="container">
+            <div class="section-head">
+                <p class="section-tag">Competition</p>
+                <h2>Winter Sports</h2>
+            </div>
+            <div class="grid sports-grid">
+                <article class="card"><h3>Alpine Skiing</h3><p>High-speed racing and technical downhill precision.</p></article>
+                <article class="card"><h3>Snowboarding</h3><p>Freestyle progression and fast head-to-head formats.</p></article>
+                <article class="card"><h3>Ice Hockey</h3><p>Elite team play and championship-level intensity.</p></article>
+                <article class="card"><h3>Figure Skating</h3><p>Artistry, control, and athletic execution on ice.</p></article>
+                <article class="card"><h3>Bobsleigh</h3><p>Power starts and split-second timing on technical tracks.</p></article>
+                <article class="card"><h3>Curling</h3><p>Strategy-driven teamwork in precision shot-making.</p></article>
+                <article class="card"><h3>Speed Skating</h3><p>Explosive pace across sprint and endurance distances.</p></article>
+                <article class="card"><h3>Biathlon</h3><p>Cross-country stamina combined with shooting accuracy.</p></article>
+            </div>
+        </div>
+    </section>
+
+    <section id="cities" class="section">
+        <div class="container">
+            <div class="section-head">
+                <p class="section-tag">Locations</p>
+                <h2>Host Cities</h2>
+            </div>
+            <div class="grid">
+                <article class="card">
+                    <h3>Milano</h3>
+                    <p>Major ice events and key ceremony programming in Italy's economic center.</p>
+                </article>
+                <article class="card">
+                    <h3>Cortina d'Ampezzo</h3>
+                    <p>Historic alpine venue framed by the Dolomites and Olympic legacy sites.</p>
+                </article>
+                <article class="card">
+                    <h3>Verona</h3>
+                    <p>Closing ceremony in the iconic Arena di Verona.</p>
+                </article>
+                <article class="card">
+                    <h3>Bormio</h3>
+                    <p>Technical and speed-focused alpine skiing competitions.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="countdown" class="section dark countdown-section">
+        <div class="container">
+            <div class="section-head">
+                <p class="section-tag">Schedule</p>
+                <h2>Countdown to Opening Ceremony</h2>
+            </div>
+            <p class="countdown-note">Target date: 6 February 2026, 19:00 CET</p>
+            <div id="timer" class="timer" aria-live="polite">
+                <div class="time-box"><span id="days">0</span><small>Days</small></div>
+                <div class="time-box"><span id="hours">0</span><small>Hours</small></div>
+                <div class="time-box"><span id="minutes">0</span><small>Minutes</small></div>
+                <div class="time-box"><span id="seconds">0</span><small>Seconds</small></div>
+            </div>
+            <p id="countdown-status" class="status"></p>
+        </div>
+    </section>
+
+    <section id="medals" class="section">
+        <div class="container">
+            <div class="section-head">
+                <p class="section-tag">Performance</p>
+                <h2>Medal Table Preview</h2>
+            </div>
+            <div class="table-wrap">
+                <table>
+                    <caption>Illustrative medal table</caption>
+                    <thead>
+                        <tr>
+                            <th>Country</th>
+                            <th>Gold</th>
+                            <th>Silver</th>
+                            <th>Bronze</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Italy</td>
+                            <td>0</td>
+                            <td>0</td>
+                            <td>0</td>
+                        </tr>
+                        <tr>
+                            <td>USA</td>
+                            <td>0</td>
+                            <td>0</td>
+                            <td>0</td>
+                        </tr>
+                        <tr>
+                            <td>Germany</td>
+                            <td>0</td>
+                            <td>0</td>
+                            <td>0</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <p>&copy; 2026 Milano Cortina Winter Olympics | Designed by Engjell Ibrahimi</p>
+    </div>
+</footer>
+
+<script>
+function scrollToSection(sectionId) {
+    const target = document.getElementById(sectionId);
+    if (target) {
+        target.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+}
+
+(function startCountdown() {
+    const targetDate = new Date("2026-02-06T19:00:00+01:00").getTime();
+    const daysEl = document.getElementById("days");
+    const hoursEl = document.getElementById("hours");
+    const minutesEl = document.getElementById("minutes");
+    const secondsEl = document.getElementById("seconds");
+    const statusEl = document.getElementById("countdown-status");
+    let timerInterval;
+
+    function setClockValues(days, hours, minutes, seconds) {
+        daysEl.textContent = String(days);
+        hoursEl.textContent = String(hours).padStart(2, "0");
+        minutesEl.textContent = String(minutes).padStart(2, "0");
+        secondsEl.textContent = String(seconds).padStart(2, "0");
+    }
+
+    function updateTimer() {
+        const now = Date.now();
+        const distance = targetDate - now;
+
+        if (distance <= 0) {
+            setClockValues(0, 0, 0, 0);
+            statusEl.textContent = "Milano Cortina 2026 has started.";
+            if (timerInterval) {
+                clearInterval(timerInterval);
+            }
+            return;
+        }
+
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+        setClockValues(days, hours, minutes, seconds);
+        statusEl.textContent = "Time remaining until the opening ceremony.";
+    }
+
+    updateTimer();
+    timerInterval = setInterval(updateTimer, 1000);
+})();
+</script>
+</body>
+</html>
